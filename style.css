@@ -140,5 +140,23 @@
 .hero-section{
     background-image: url("hero-image.jpeg");
     background-size: cover;
-    height: 600px;
+    height: 400px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+.hero-msg{
+    color:black;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    font-size: 0.85rem;
+    justify-content: center;
+    width: 80%;
+    margin-bottom: 20px;
+}
+.hero-msg a{
+    text-decoration: none;
+    color: #007185;
 }
